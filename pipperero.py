@@ -6,7 +6,7 @@ def cx():
     tk.Label(root, text="GRAZIEE!", font=20).pack()
 def no():
      
-    tk.Label(root, text="ora chiamo faustino, preparati...", font=25).pack()
+    tk.Label(root, text="ora chiamo il bidello, preparati...", font=25).pack()
 def onr():
     tk.Label(top, text='GRAZIE!!!', font=36).pack()
 def bn():
